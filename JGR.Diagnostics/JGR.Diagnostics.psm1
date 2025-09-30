@@ -6,9 +6,7 @@ function Get-CounterRawValue {
         [Parameter(Mandatory = $true)][string[]]$IdentificationCounterValues,
         [Parameter(Mandatory = $true)][string[]]$CounterNames
     )
-
     $data = [System.Diagnostics.PerformanceCounterCategory]::new($Set).ReadCategory()
-
     foreach ($IdentificationCounterValue in $IdentificationCounterValues) {
         $index = @($data[$IdentificationCounterName].Values | ForEach-Object { [string]$_.RawValue }).IndexOf($IdentificationCounterValue)
         $props = [ordered]@{}

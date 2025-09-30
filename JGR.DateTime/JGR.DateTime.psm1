@@ -4,7 +4,6 @@ function Format-DateTime {
         [Parameter()][datetime]$DateTime,
         [Parameter()][string]$Format = 'HH:mm'
     )
-
     $rollover = $env:JGR_DAY_ROLLOVER ?? 0
     Write-Debug ('Format-DateTime: DateTime={0} Format={1} Rollover={2}' -f $DateTime, $Format, $rollover)
     if ($Format -cmatch 'hh?') {
