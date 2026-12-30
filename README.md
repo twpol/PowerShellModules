@@ -1,5 +1,10 @@
 # PowerShellModules
 
+## Policies
+
+- No AI/LLM use of any kind.
+- No bigotry of any kind.
+
 ## JGR.Data
 
 - `Get-JsonFileItem [-JsonField] <string> [-JsonValue] <string> -LiteralPath <string[]> [-JsonPath <string[]>] [<CommonParameters>]`
